@@ -8,9 +8,10 @@ Configuration definitions used throughout the Chemical Technologies suite of mod
 
 ## Dependencies
 
-- [ModuleManager (4.2.3)](https://github.com/sarbian/ModuleManager)
+- [ModuleManager (4.4.1)](https://github.com/sarbian/ModuleManager)
 - [B9PartSwitch (2.21.0.1)](https://github.com/KSPModStewards/B9PartSwitch)
 - [Community Resource Pack (112.0.1)](https://github.com/UmbraSpaceIndustries/CommunityResourcePack)
+- [Ignition (1.3.0)](https://github.com/CharleRoger/Ignition)
 
 ## Compatibility
 

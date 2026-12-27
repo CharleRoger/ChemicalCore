@@ -1,3 +1,5 @@
+# 1.6.0
+- Moved tank density computation responsibility to Ignition (removed `ChemicalCoreSettings`)
 # 1.5.2.1
 - Fixed rounding of values in tank density formula
 # 1.5.2
